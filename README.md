@@ -138,12 +138,8 @@ Potential extensions include:
 - Incorporation of transaction costs and liquidity constraints.
 - Out-of-sample validation of hedging strategies.
 
-## Author
+## Authors
 
-**Shervin Nayebzadeh**
+Shervin Nayebzadeh, Abhiroop Bansal, Leonid Zhuravlev
 
-M.S. Mathematical Finance & Financial Technology, Boston University
 
-Research interests include quantitative finance, fixed-income modelling, derivatives pricing, systematic investing and financial risk management.
-
-[LinkedIn](https://www.linkedin.com/in/shervin-nayebzadeh-6b8372155/) | [GitHub](https://github.com/ShervUofT)
